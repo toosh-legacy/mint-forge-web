@@ -23,19 +23,20 @@ function ContentsLink({ to, children }: { to: number; children: ReactNode }) {
   );
 }
 
-const TOC: [number, string][] = [
-  [2, "Before the Kingdoms"],
-  [3, "The Three Titans"],
-  [5, "The Realm of Forgevale"],
-  [6, "Prologue · The Day of Binding"],
-  [8, "I · The First Forging"],
-  [9, "II · Cardwick & the Lanternfall Cup"],
-  [10, "III · The Forgotten Sovereign"],
-  [12, "A Field Guide to the Veil"],
-  [13, "IV · Where the Truth Lives"],
-  [15, "Eledrith, City of Eternals"],
-  [16, "The Guild of the Eternal Bough"],
-  [17, "The Siege of Eledrith"],
+/** Chapters: [page index, contents label, short tab label]. Drives the contents page and the chapter tabs. */
+export const TOC: [number, string, string][] = [
+  [2, "Before the Kingdoms", "Origins"],
+  [3, "The Three Titans", "Titans"],
+  [5, "The Realm of Forgevale", "The Realm"],
+  [6, "Prologue · The Day of Binding", "Prologue"],
+  [8, "I · The First Forging", "Ch. I"],
+  [9, "II · Cardwick & the Lanternfall Cup", "Ch. II"],
+  [10, "III · The Forgotten Sovereign", "Ch. III"],
+  [12, "A Field Guide to the Veil", "The Veil"],
+  [13, "IV · Where the Truth Lives", "Ch. IV"],
+  [15, "Eledrith, City of Eternals", "Eledrith"],
+  [16, "The Guild of the Eternal Bough", "The Guild"],
+  [17, "The Siege of Eledrith", "The Siege"],
 ];
 
 export const PAGES: LorePage[] = [
