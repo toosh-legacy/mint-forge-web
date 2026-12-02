@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useLenis } from "lenis/react";
-import { Crown, Download, Hammer, House, Mail, ShoppingBag, Sparkles } from "lucide-react";
+import { BookOpen, Crown, Download, Hammer, House, Mail, ShoppingBag, Sparkles } from "lucide-react";
 import { Dock, DockDivider, DockItem } from "./ui/dock";
 
 const LINKS = [
   { id: "forge", label: "Home", icon: <House /> },
   { id: "gods", label: "The Gods", icon: <Crown /> },
+  { id: "lore", label: "The Lore", icon: <BookOpen /> },
   { id: "bind", label: "Forge a card", icon: <Hammer /> },
   { id: "merch", label: "Merch", icon: <ShoppingBag /> },
   { id: "join", label: "Join the list", icon: <Sparkles /> },

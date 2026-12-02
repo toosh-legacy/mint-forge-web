@@ -6,6 +6,7 @@ import { Loader } from "./Loader";
 import { Nav } from "./Nav";
 import { ForgeSequence } from "./ForgeSequence";
 import { Merch } from "./Merch";
+import { LoreBook } from "./lore/LoreBook";
 import { BindCard } from "./BindCard";
 import { Footer } from "./Footer";
 import { DownloadModal } from "./DownloadModal";
@@ -20,6 +21,7 @@ export function Experience() {
       <Nav show={ready} onDownload={() => setDownload(true)} />
       <main>
         <ForgeSequence onDownload={() => setDownload(true)} />
+        <LoreBook />
         <BindCard />
         <Merch />
       </main>

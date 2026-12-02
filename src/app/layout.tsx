@@ -1,9 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Manrope } from "next/font/google";
+import { Caveat, Cinzel, IM_Fell_English, Manrope } from "next/font/google";
 import "./globals.css";
 
 const cinzel = Cinzel({
   variable: "--font-cinzel",
+  subsets: ["latin"],
+});
+
+// Lore book: an old-print body face and a handwriting face for marginalia.
+const fell = IM_Fell_English({
+  variable: "--font-fell",
+  weight: "400",
+  style: ["normal", "italic"],
+  subsets: ["latin"],
+});
+
+const caveat = Caveat({
+  variable: "--font-caveat",
   subsets: ["latin"],
 });
 
@@ -29,7 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${cinzel.variable} ${manrope.variable} antialiased`}
+      className={`${cinzel.variable} ${manrope.variable} ${fell.variable} ${caveat.variable} antialiased`}
       suppressHydrationWarning
     >
       <head>
