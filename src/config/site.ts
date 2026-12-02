@@ -1,10 +1,10 @@
 // ✏️ Edit this file to fill in real details — everything in the footer and merch grid reads from here.
 
 export const DEVELOPER = {
-  name: "Your Name",
+  name: "Tushaar Sood",
   role: "Creator & Developer of MintForge",
   blurb: "Questions, collabs, press or bug reports — the forge is always lit.",
-  email: "hello@example.com",
+  email: "tushsood@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/your-handle", icon: "github" },
     { label: "X / Twitter", href: "https://x.com/your-handle", icon: "x" },
